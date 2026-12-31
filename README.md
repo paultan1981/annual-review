@@ -61,3 +61,5 @@ Your answers stay in your own review document or file. The skill does not send t
 ## Credit
 
 The method and structure come from *Life in Perspective* by Tiago Forte. The prompts are reworded, and the skill points to the book for the original wording. Buy the book if you use this.
+
+This is an unofficial tool. It is not affiliated with or endorsed by Tiago Forte or the book's publisher.

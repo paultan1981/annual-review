@@ -110,7 +110,7 @@ Open with one line saying that these are your analysis and not their words, and 
 
 ## Credit
 
-The method and structure come from *Life in Perspective* by Tiago Forte. The prompts in the reference files are reworded. If the person asks for the book's exact wording, point them to the book.
+The method and structure come from *Life in Perspective* by Tiago Forte. The prompts in the reference files are reworded. If the person asks for the book's exact wording, point them to the book. This skill is unofficial and is not affiliated with or endorsed by the author; say so if asked.
 
 ## Reference files
 

@@ -4,7 +4,7 @@ Kandungan sumber untuk buku kerja Bahasa Melayu. Setiap tajuk `##` ialah satu ba
 
 ## Cara menggunakan buku kerja ini
 
-Dengan panduan Claude, buku kerja ini mengambil masa kira-kira 5 hingga 7 jam kesemuanya. Kalau diisi sendiri di atas kertas, masanya lebih lama. Hasilnya empat perkara: potret diri masa depan, senarai projek, surat tahunan dan kalendar semakan. Buku kerja ini mengikut kaedah ARC daripada *Life in Perspective* karya Tiago Forte, dan soalan-soalannya telah diolah semula.
+Dengan panduan Claude, buku kerja ini mengambil masa kira-kira 5 hingga 7 jam kesemuanya. Kalau diisi sendiri di atas kertas, masanya lebih lama. Hasilnya empat perkara: potret diri masa depan, senarai projek, surat tahunan dan kalendar semakan. Buku kerja ini mengikut kaedah ARC daripada *Life in Perspective* karya Tiago Forte, dan soalan-soalannya telah diolah semula. Ini buku kerja tidak rasmi, tiada kaitan dengan penulis dan tidak disahkan oleh beliau.
 
 | Bahagian | Apa yang anda buat | Bila | Selesai |
 | --- | --- | --- | --- |

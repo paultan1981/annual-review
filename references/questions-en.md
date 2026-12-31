@@ -4,7 +4,7 @@ Labels: `Say:` is spoken to the user as written. `Help:` is spoken together with
 
 ## Opening
 
-Say: This is a guided annual review in five parts: prepare, appreciate the past, reflect on the present, create the future, and the project list. There is a short closing at the end, where I give you my observations. I ask one question at a time and you answer in your own words, short or long. At the end of each part you can carry on or pick it up tomorrow. If you want to know the point of a question, ask me "why this question". Your answers belong to you, and I will not send them to anyone.
+Say: This is a guided annual review in five parts: prepare, appreciate the past, reflect on the present, create the future, and the project list. There is a short closing at the end, where I give you my observations. I ask one question at a time and you answer in your own words, short or long. At the end of each part you can carry on or pick it up tomorrow. If you want to know the point of a question, ask me "why this question". Your answers belong to you, and I will not send them to anyone. The method comes from the book *Life in Perspective* by Tiago Forte, with the questions reworded. This is an unofficial tool, not affiliated with or endorsed by the author.
 
 Claude: Ask the project question below, then say the materials line.
 

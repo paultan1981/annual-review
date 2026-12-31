@@ -4,7 +4,7 @@ Source content for the English workbook. Each `##` heading is one section of the
 
 ## How to use this workbook
 
-Guided by Claude, this workbook takes about 5 to 7 hours in all. Working through it alone on paper takes longer. It produces four things: a future self-portrait, a project list, an annual letter and a check-in calendar. It follows the ARC method from *Life in Perspective* by Tiago Forte, with the prompts reworded.
+Guided by Claude, this workbook takes about 5 to 7 hours in all. Working through it alone on paper takes longer. It produces four things: a future self-portrait, a project list, an annual letter and a check-in calendar. It follows the ARC method from *Life in Perspective* by Tiago Forte, with the prompts reworded. This is an unofficial workbook, not affiliated with or endorsed by the author.
 
 | Block | What you do | When | Done |
 | --- | --- | --- | --- |

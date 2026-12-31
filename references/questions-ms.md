@@ -4,7 +4,7 @@ Labels: `Say:` is spoken to the user as written. `Help:` is spoken together with
 
 ## Pembukaan
 
-Say: Ini sesi refleksi tahunan yang saya pandu, dalam lima bahagian: persediaan, menghargai masa lalu, menilai masa kini, mencipta masa depan, dan senarai projek. Ada penutup ringkas pada akhirnya, dan di situ saya akan kongsi pemerhatian saya. Saya akan tanya satu demi satu dan anda jawab dengan kata-kata sendiri, pendek atau panjang. Pada akhir setiap bahagian, anda boleh pilih untuk teruskan atau sambung esok. Kalau mahu tahu tujuan sesuatu soalan, tanya saya "kenapa soalan ini". Semua jawapan ini hak anda sendiri, dan saya tidak akan hantar kepada sesiapa.
+Say: Ini sesi refleksi tahunan yang saya pandu, dalam lima bahagian: persediaan, menghargai masa lalu, menilai masa kini, mencipta masa depan, dan senarai projek. Ada penutup ringkas pada akhirnya, dan di situ saya akan kongsi pemerhatian saya. Saya akan tanya satu demi satu dan anda jawab dengan kata-kata sendiri, pendek atau panjang. Pada akhir setiap bahagian, anda boleh pilih untuk teruskan atau sambung esok. Kalau mahu tahu tujuan sesuatu soalan, tanya saya "kenapa soalan ini". Semua jawapan ini hak anda sendiri, dan saya tidak akan hantar kepada sesiapa. Kaedah ini diambil daripada buku *Life in Perspective* karya Tiago Forte, dan soalan-soalannya telah diolah semula. Ini alat tidak rasmi, tiada kaitan dengan penulis dan tidak disahkan oleh beliau.
 
 Claude: Ask the project question below, then say the materials line.
 
